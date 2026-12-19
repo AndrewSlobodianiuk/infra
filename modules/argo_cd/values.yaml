@@ -1,0 +1,13 @@
+# Налаштування Argo CD. Вимкнено зайві компоненти, щоб вистачило малих вузлів.
+dex:
+  enabled: false # SSO не використовуємо
+
+notifications:
+  enabled: false
+
+applicationSet:
+  replicas: 0
+
+server:
+  service:
+    type: ClusterIP # доступ через kubectl port-forward, без платного LoadBalancer

@@ -1,0 +1,4 @@
+# Реальні значення передає Terraform (argo_cd.tf)
+applications: []
+repositories: []
+repoToken: ""
