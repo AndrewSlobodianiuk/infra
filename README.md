@@ -15,7 +15,7 @@ infra/
 
 ## Запуск
 
-Коштує грошей, поки працює: EKS control plane, 2 × t3.medium, EBS-диск.
+Коштує грошей, поки працює: EKS control plane, 2 × c7i-flex.large, EBS-диск.
 Потрібні `aws`, `terraform`, `kubectl`. Команди виконуються з цієї папки.
 
 1. Створіть на GitHub репозиторії `web-app` і `manifests` та запуште в них відповідні папки.

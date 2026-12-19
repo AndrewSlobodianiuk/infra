@@ -1,3 +1,4 @@
 # Скопіюйте у terraform.tfvars і підставте свої значення
+# Нові репозиторії: "owner@OWNER_ID/web-app@REPO_ID" (ID: https://api.github.com/repos/owner/web-app)
 github_repository = "your-user/web-app"
 gitops_repo_url   = "https://github.com/your-user/manifests.git"

@@ -1,5 +1,5 @@
 variable "github_repository" {
-  description = "Репозиторій web-app (owner/name), якому дозволено push в ECR. Порожньо: роль не створюється"
+  description = "Репозиторій web-app, якому дозволено push в ECR: owner/name, а для нових репозиторіїв owner@ID/name@ID. Порожньо: роль не створюється"
   type        = string
   default     = ""
 }

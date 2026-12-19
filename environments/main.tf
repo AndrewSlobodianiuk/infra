@@ -20,7 +20,7 @@ module "eks" {
   source        = "../modules/eks"
   cluster_name  = "eks-cluster-demo"        # Назва кластера
   subnet_ids    = module.vpc.public_subnets # ID підмереж
-  instance_type = "t3.medium"               # Тип інстансів
+  instance_type = "c7i-flex.large"          # Тип інстансів (дозволений на Free plan)
   desired_size  = 2                         # Бажана кількість нодів
   max_size      = 3                         # Максимальна кількість нодів
   min_size      = 2                         # Мінімальна кількість нодів
